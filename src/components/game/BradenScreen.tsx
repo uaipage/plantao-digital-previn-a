@@ -2,6 +2,7 @@ import React, { useMemo } from "react";
 import { PatientCase, BRADEN_CATEGORIES, getBradenRisk } from "@/data/gameData";
 import { ArrowLeft, CheckCircle2, XCircle, RotateCcw } from "lucide-react";
 import SbarSidebar from "./SbarSidebar";
+import SuccessBurst from "./SuccessBurst";
 
 interface BradenScreenProps {
   patient: PatientCase;
@@ -105,7 +106,8 @@ const BradenScreen: React.FC<BradenScreenProps> = ({
         </div>
 
         {/* Total */}
-        <div className="hospital-card flex items-center justify-between">
+        <div className="hospital-card flex items-center justify-between relative overflow-hidden">
+          <SuccessBurst active={showFeedback && isCorrect} />
           <div>
             <span className="font-bold text-foreground">Total: </span>
             <span className="text-2xl font-mono font-bold text-primary">{total || "—"}</span>

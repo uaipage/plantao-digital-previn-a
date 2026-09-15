@@ -1,5 +1,7 @@
 import React from "react";
-import { ArrowLeft, ArrowRight, ShoppingCart } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Supervisor, SupervisorMessage } from "./Supervisor";
+import TreatmentCart from "./TreatmentCart";
 
 interface Phase3TransitionScreenProps {
   onBack: () => void;
@@ -20,13 +22,18 @@ const Phase3TransitionScreen: React.FC<Phase3TransitionScreenProps> = ({
       </div>
 
       <div className="max-w-lg mx-auto text-center space-y-6">
-        <div className="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center mx-auto">
-          <ShoppingCart className="w-10 h-10 text-primary" />
+        <div className="phase-transition-panel rounded-2xl p-4 flex items-center justify-center gap-2">
+          <TreatmentCart className="w-24 h-24 md:w-28 md:h-28" />
+          <Supervisor pose="explain" className="w-24 h-28 md:w-28 md:h-32 supervisor-bob" />
         </div>
 
         <h2 className="text-2xl font-bold text-foreground">
           Prescrição e Tratamento
         </h2>
+
+        <SupervisorMessage pose="explain" className="text-left">
+          <p>“Estes são os materiais que temos para curativos.”</p>
+        </SupervisorMessage>
 
         <div className="hospital-card text-left space-y-4 text-sm text-foreground leading-relaxed">
           <p>

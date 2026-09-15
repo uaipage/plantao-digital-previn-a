@@ -1,6 +1,7 @@
 import React from "react";
-import { PatientCase, TREATMENT_PRODUCTS } from "@/data/gameData";
-import { ArrowLeft, CheckCircle2, ShoppingCart, XCircle, RotateCcw } from "lucide-react";
+import { PatientCase, TREATMENT_PRODUCTS, TREATMENT_CLEANING_NOTE } from "@/data/gameData";
+import { ArrowLeft, CheckCircle2, ShoppingCart, XCircle, RotateCcw, SprayCan } from "lucide-react";
+import SuccessBurst from "./SuccessBurst";
 
 import imgAGE from "@/assets/tratamentos/AGE.png";
 import imgAlginatoDeCálcio from "@/assets/tratamentos/Alginato_de_calcio.png";
@@ -8,7 +9,6 @@ import imgAlginatoDeCálcioComPrata from "@/assets/tratamentos/Alginatocomprata.
 import imgCarvaoAtivado from "@/assets/tratamentos/Carvao_ativado.png";
 import imgCarvaoComPrata from "@/assets/tratamentos/Carvao_com_prata.png";
 import imgColagenase from "@/assets/tratamentos/Colagenase.png";
-import imgColchaoPneumatico from "@/assets/tratamentos/colchaopneumatico.png";
 import imgCoxim from "@/assets/tratamentos/Coxim.png";
 import imgFilmeTransparente from "@/assets/tratamentos/Curativo_transparente.png";
 import imgGaze from "@/assets/tratamentos/Gaze.png";
@@ -19,10 +19,8 @@ import imgOxidoDeZinco from "@/assets/tratamentos/oxido_de_zinco.png";
 import imgCremeBarreira from "@/assets/tratamentos/creme_barreira.png";
 import imgPapaina10 from "@/assets/tratamentos/Papaina10.png";
 import imgPapaina2 from "@/assets/tratamentos/Papaina2.png";
-import imgPHMB from "@/assets/tratamentos/PHMB.png";
 import imgSulfadiazinaDePrata from "@/assets/tratamentos/Sulfadiazina_de_prata.png";
-import imgSoroFisiologico from "@/assets/tratamentos/Soro_fisiologico.png";
-
+import imgSolucaoPolimerica from "@/assets/tratamentos/solucao_polimerica.png";
 import imgJoaquim from "@/assets/pacientes/Joaquim.jpg";
 import imgLucinda from "@/assets/pacientes/Lucinda.png";
 import imgOtavio from "@/assets/pacientes/Otavio.png";
@@ -32,9 +30,9 @@ import imgAntonia from "@/assets/pacientes/Antonia.png";
 const PATIENT_IMAGES: Record<number, string> = {
   201: imgJoaquim,
   202: imgLucinda,
-  204: imgOtavio,
-  205: imgManoel,
-  206: imgAntonia,
+  203: imgOtavio,
+  204: imgManoel,
+  205: imgAntonia,
 };
 
 const PRODUCT_IMAGES: Record<string, string> = {
@@ -44,11 +42,10 @@ const PRODUCT_IMAGES: Record<string, string> = {
   "Carvão Ativado": imgCarvaoAtivado,
   "Carvão Ativado com Prata": imgCarvaoComPrata,
   "Colagenase": imgColagenase,
-  "Colchão Pneumático": imgColchaoPneumatico,
   "Coxim": imgCoxim,
   "Creme Barreira": imgCremeBarreira,
   "Filme Transparente": imgFilmeTransparente,
-  "Membrana Polimérica": imgFilmeTransparente,
+  "Solucão Polimérica": imgSolucaoPolimerica,
   "Gaze": imgGaze,
   "Hidrocolóide": imgHidrocoloide,
   "Hidrofibra": imgHidrofibra,
@@ -56,8 +53,6 @@ const PRODUCT_IMAGES: Record<string, string> = {
   "Óxido de Zinco": imgOxidoDeZinco,
   "Papaína 2%": imgPapaina2,
   "Papaína 10%": imgPapaina10,
-  "PHMB (Polihexanida)": imgPHMB,
-  "Soro Fisiológico": imgSoroFisiologico,
   "Sulfadiazina de Prata": imgSulfadiazinaDePrata,
 };
 
@@ -103,6 +98,11 @@ const TreatmentScreen: React.FC<TreatmentScreenProps> = ({
           {patient.treatmentQuestion && (
             <p className="text-sm font-semibold text-foreground mt-3">{patient.treatmentQuestion}</p>
           )}
+        </div>
+
+        <div className="hospital-card border-l-4 border-l-accent flex items-start gap-3 bg-accent/5">
+          <SprayCan className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+          <p className="text-sm text-foreground">{TREATMENT_CLEANING_NOTE}</p>
         </div>
 
         <div className="flex gap-5 items-start">
@@ -167,13 +167,15 @@ const TreatmentScreen: React.FC<TreatmentScreenProps> = ({
                 src={PATIENT_IMAGES[patient.id]}
                 alt={patient.name}
                 className="w-72 h-72 rounded-lg object-cover"
+                style={patient.id === 204 ? { objectPosition: "25% 55%" } : undefined}
               />
             </div>
           )}
         </div>
 
         {isCompleted && (
-          <div className="hospital-card border-l-4 border-l-success">
+          <div className="hospital-card border-l-4 border-l-success relative overflow-hidden">
+            <SuccessBurst active={isCompleted} />
             <div className="flex items-start gap-3">
               <CheckCircle2 className="w-5 h-5 text-success flex-shrink-0 mt-0.5" />
               <div className="text-sm">

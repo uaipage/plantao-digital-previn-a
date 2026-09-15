@@ -11,6 +11,7 @@ export type GameScreen =
   | "phase2-word"
   | "phase2-patient"
   | "phase2-transition"
+  | "braden-games"
   | "phase3"
   | "phase3-transition"
   | "phase3-patient"
@@ -318,9 +319,9 @@ function getLettersForPatient(patientId: number): string[] {
   switch (patientId) {
     case 201: return ["P", "E"];
     case 202: return ["A", "N"]; // gives A(pos6) and N(pos5)
-    case 204: return ["I"];
-    case 205: return ["V"];
-    case 206: return ["R"];
+    case 203: return ["I"];
+    case 204: return ["V"];
+    case 205: return ["R"];
     default: return [];
   }
 }
@@ -330,9 +331,9 @@ function getPositionsForPatient(patientId: number): number[] {
   switch (patientId) {
     case 201: return [0, 2]; // P, E
     case 202: return [6, 5]; // A, N
-    case 204: return [4];    // I
-    case 205: return [3];    // V
-    case 206: return [1];    // R
+    case 203: return [4];    // I
+    case 204: return [3];    // V
+    case 205: return [1];    // R
     default: return [];
   }
 }

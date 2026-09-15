@@ -3,6 +3,7 @@ import { PatientCase, LETTER_MAP, LETTER_MEANINGS } from "@/data/gameData";
 import { ArrowLeft, CheckCircle2, XCircle, RotateCcw, ArrowRight } from "lucide-react";
 import LetterTracker from "./LetterTracker";
 import SbarSidebar from "./SbarSidebar";
+import SuccessBurst from "./SuccessBurst";
 
 interface CaseScreenProps {
   patient: PatientCase;
@@ -112,8 +113,8 @@ const CaseScreen: React.FC<CaseScreenProps> = ({
         )}
 
         {showFeedback && (
-          <div className={`hospital-card border-l-4 ${isCorrect ? "border-l-success" : "border-l-destructive"}`}>
-            <div className="flex items-start gap-3">
+          <div className={`hospital-card border-l-4 relative overflow-hidden ${isCorrect ? "border-l-success" : "border-l-destructive"} ${isCorrect ? "success-burst" : ""}`}>
+            <SuccessBurst active={!!isCorrect} />            <div className="flex items-start gap-3">
               {isCorrect ? (
                 <CheckCircle2 className="w-6 h-6 text-success flex-shrink-0 mt-0.5" />
               ) : (

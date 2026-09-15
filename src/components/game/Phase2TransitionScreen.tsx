@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from "react";
 import { Lock, Unlock, ArrowLeft, ArrowRight, Calculator } from "lucide-react";
 import { patients } from "@/data/gameData";
+import { SupervisorMessage } from "./Supervisor";
 
 interface Phase2TransitionScreenProps {
   phase2BradenInputs: Record<number, Record<string, number>>;
@@ -104,15 +105,18 @@ const Phase2TransitionScreen: React.FC<Phase2TransitionScreenProps> = ({
             </button>
           </>
         ) : (
-          <div className="space-y-6">
+          <div className="space-y-6 phase-transition-panel rounded-2xl p-5">
             <h2 className="text-2xl font-bold text-foreground">
               ✅ Scores confirmados com sucesso!
             </h2>
-            <p className="text-foreground">
-              Todos os scores de Braden estão corretos. Você está pronto para a fase de tratamento.
-            </p>
+            <SupervisorMessage pose="cheer" className="text-left">
+              <p>
+                Excelente trabalho! Todos os scores de Braden estão corretos. Agora vamos praticar um
+                pouco mais o que aprendemos antes de seguir para a fase de tratamento.
+              </p>
+            </SupervisorMessage>
             <button onClick={onContinuePhase3} className="hospital-btn-primary flex items-center gap-2 mx-auto">
-              Continuar para Fase 3 — Tratamento
+              Continuar
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>

@@ -56,12 +56,12 @@ export const patients: PatientCase[] = [
     },
     scenario: "O Sr. Joaquim está constantemente \"escorregando\" na cama, com o queixo próximo ao peito. O cateter nasal está esticado e pressionando a parte superior da orelha. Ao avaliá-lo, você percebe também que a fralda e a roupa de cama estão úmidas.",
     enigmaTitle: "Enigma: Posicionamento de dispositivos e Evitar umidade (\"P\" e \"E\")",
-    enigmaQuestion: "Há mais de um fator colocando a pele do Sr. Joaquim em risco. Qual conjunto de cuidados é o mais adequado?",
+    enigmaQuestion: "Diante desse cenário, percebe-se a presença de fatores adicionais de risco para a pele do Sr. Joaquim. Dessa forma, que ações devem ser adotadas?",
     options: [
-      { label: "A", text: "Reposiciona o paciente com auxílio de outro profissional e utilizando um lençol móvel, elevando a cabeceira a 60° para melhorar o padrão ventilatório. Fixa o cateter nasal com fita hipoalergênica, mantendo-o sob leve tração. Realiza a higiene da região perineal com sabonete de pH neutro e troca a fralda e a roupa de cama molhadas." },
-      { label: "B", text: "Mantém temporariamente o paciente na posição atual para evitar o desconforto decorrente de reposicionamentos frequentes, protege a pele no ponto de contato com o cateter e mantém a cabeceira a 45°. Realiza a higiene da região perineal com sabonete de pH levemente ácido e utiliza duas fraldas, sendo uma delas como \"absorvente\", para aumentar a absorção e evitar que a roupa de cama fique úmida." },
-      { label: "C", text: "Reposiciona o paciente com auxílio de outro profissional com um lençol móvel, mantém a cabeceira entre 30–45° e utiliza almofadas nos membros inferiores para reduzir o deslizamento. Protege a pele no ponto de contato com o cateter. Realiza a higiene da região perineal com sabonete de pH neutro e, após trocar a fralda úmida, coloca uma segunda fralda, utilizada como \"absorvente\", no interior da fralda seca para evitar vazamentos, trocando-a quando estiver saturada." },
-      { label: "D", text: "Reposiciona o paciente com auxílio de outro profissional e utilizando um lençol móvel, mantendo a cabeceira entre 30–45° para reduzir o deslizamento no leito. Reposiciona o cateter nasal, eliminando a tração e aliviando a pressão sobre a orelha. Realiza a higiene da região perineal com sabonete de pH levemente ácido e troca a fralda e a roupa de cama úmidas." }
+      { label: "A", text: "Reposicionar o paciente com auxílio de outro profissional e utilizando um lençol móvel, elevando a cabeceira a 60° para melhorar o padrão ventilatório. Fixar o cateter nasal com fita hipoalergênica, mantendo-o sob leve tração. Realizar a higiene da região perineal com sabonete de pH neutro e trocar a fralda e a roupa de cama molhadas." },
+      { label: "B", text: "Manter temporariamente o paciente na posição atual para evitar o desconforto decorrente de reposicionamentos frequentes, proteger a pele no ponto de contato com o cateter e manter a cabeceira a 45°. Realizar a higiene da região perineal com sabonete de pH levemente ácido e utilizar duas fraldas, sendo uma delas como \"absorvente\", para aumentar a absorção e evitar que a roupa de cama fique úmida." },
+      { label: "C", text: "Reposicionar o paciente com auxílio de outro profissional com um lençol móvel, manter a cabeceira entre 30–45° e utilizar almofadas nos membros inferiores para reduzir o deslizamento. Proteger a pele no ponto de contato com o cateter. Realizar a higiene da região perineal com sabonete de pH neutro e, após trocar a fralda úmida, colocar uma segunda fralda, utilizada como \"absorvente\", no interior da fralda seca para evitar vazamentos, trocando-a quando estiver saturada." },
+      { label: "D", text: "Reposicionar o paciente com auxílio de outro profissional e utilizando um lençol móvel, mantendo a cabeceira entre 30–45° para reduzir o deslizamento no leito. Reposicionar o cateter nasal, eliminando a tração e aliviando a pressão sobre a orelha. Realizar a higiene da região perineal com sabonete de pH levemente ácido e trocar a fralda e a roupa de cama úmidas." }
     ],
     correctAnswer: 3,
     letter: "P e E",
@@ -85,9 +85,9 @@ export const patients: PatientCase[] = [
     },
     lesionDescription: "Lesão de 3 cm na região auricular esquerda, com tecido necrótico seco (LPP relacionada a dispositivo médico).",
     treatmentQuestion: "Qual a conduta terapêutica imediata para evitar a progressão da lesão?",
-    productOptions: ["Papaína 10%", "Papaína 2%", "PHMB (Polihexanida)", "Soro Fisiológico", "Alginato de Cálcio", "Alginato de Cálcio com Prata", "Carvão Ativado", "Creme Barreira", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra"],
-    correctTreatments: ["Papaína 2%", "Alginato de Cálcio com Prata", "Creme Barreira"],
-    treatmentExplanation: "Desbridamento autolítico com Papaína 2%; redução da carga microbiana com Alginato de Cálcio com Prata; proteção perilesional com Creme Barreira.",
+    productOptions: ["Papaína 10%", "Papaína 2%", "Carvão Ativado", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "AGE (Ácidos Graxos Essenciais)", "Gaze", "Hidrocolóide", "Colagenase", "Filme Transparente"],
+    correctTreatments: ["Papaína 10%"],
+    treatmentExplanation: "Desbridamento químico do tecido necrótico com Papaína 10%, favorecendo a remoção do tecido desvitalizado na região auricular.",
     nursingAction: "Reposicionamento do dispositivo médico (cateter) para cessar a pressão local e uso de coxins."
   },
   {
@@ -104,7 +104,7 @@ export const patients: PatientCase[] = [
     },
     scenario: "A Sra. Lucinda Alves está acamada, é dependente para os cuidados e apresenta limitações decorrentes de um AVC. Encontra-se em jejum enquanto aguarda a confirmação radiológica do posicionamento da sonda antes do início da dieta enteral.",
     enigmaTitle: "Enigma: Avaliação de Risco e Nutrição (\"A\" e \"N\")",
-    enigmaQuestion: "Ao avaliar a Sra. Lucinda, você identifica diversos fatores que podem aumentar seu risco para novas lesões por pressão. Considerando os dados clínicos disponíveis, a Escala de Braden e seu estado nutricional, qual é a interpretação e a conduta mais adequadas?",
+    enigmaQuestion: "Considerando o quadro clínico da Sra. Lucinda, a pontuação da Escala de Braden e a avaliação do seu estado nutricional, é possível notar diversos elementos de risco para o surgimento de novas lesões por pressão. Diante disso, qual a interpretação clínica e a conduta devem ser adotadas?",
     options: [
       { label: "A", text: "Risco moderado. Embora esteja acamada e dependente para mobilização, a força muscular preservada no hemicorpo esquerdo permite alguma movimentação, reduzindo seu risco pela Escala de Braden. Como o jejum é temporário e necessário para a segurança da paciente, o estado nutricional pode ser reavaliado após a liberação da sonda e o início da dieta enteral." },
       { label: "B", text: "Risco alto. A condição de acamada, a mobilidade muito limitada e a dependência para mobilização contribuem para a redução da pontuação na Escala de Braden. Como a ingestão nutricional adequada favorece a tolerância e a recuperação dos tecidos, a dieta enteral deve ser iniciada imediatamente, mesmo antes da confirmação radiológica do posicionamento da sonda." },
@@ -133,14 +133,14 @@ export const patients: PatientCase[] = [
     },
     lesionDescription: "Lesão de 7 cm em região sacral, com esfacelos em centro e tecido de granulação ao redor, bordas irregulares, maceradas e sangrantes (LPP Estágio 3).",
     treatmentQuestion: "Qual a conduta para favorecer a reparação tecidual?",
-    productOptions: ["Papaína 10%", "Papaína 2%", "PHMB (Polihexanida)", "Soro Fisiológico", "Alginato de Cálcio", "Alginato de Cálcio com Prata", "Carvão Ativado", "Coxim", "Carvão Ativado com Prata", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco"],
-    correctTreatments: ["Hidrogel", "Hidrofibra", "Óxido de Zinco"],
-    treatmentExplanation: "Desbridamento do esfacelo com Hidrogel; Hidrofibra para as bordas sangrantes em tecido de granulação; Óxido de Zinco para proteção perilesional e evitar maceração.",
+    productOptions: ["Papaína 10%", "Papaína 2%", "Alginato de Cálcio", "Alginato de Cálcio com Prata", "Carvão Ativado", "Coxim", "Carvão Ativado com Prata", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra"],
+    correctTreatments: ["Hidrogel", "Hidrofibra", "Carvão Ativado com Prata"],
+    treatmentExplanation: "Desbridamento do esfacelo com Hidrogel; Hidrofibra para as bordas sangrantes em tecido de granulação; Carvão Ativado com Prata para controle da carga bacteriana e do odor.",
     nursingAction: "Mudança de decúbito rigorosa de 2h/2h, já que a paciente é totalmente imóvel."
   },
   {
-    id: 204,
-    bed: "Leito 204",
+    id: 203,
+    bed: "Leito 203",
     name: "Otávio Araújo",
     age: 48,
     diagnosis: "Insuficiência Cardíaca Congestiva (ICC)",
@@ -152,12 +152,12 @@ export const patients: PatientCase[] = [
     },
     scenario: "Durante a visita de enfermagem no período noturno, você encontra o Sr. Otávio dormindo na cadeira. Ao verificar as informações do plantão anterior, percebe que ele permanece sentado desde após o almoço.",
     enigmaTitle: "Enigma: Inspeção da pele (\"I\")",
-    enigmaQuestion: "A permanência prolongada na mesma posição exige uma avaliação cuidadosa da pele. Ao examinar o Sr. Otávio, o que você deve procurar e quais cuidados devem ser realizados imediatamente?",
+    enigmaQuestion: "Sabendo da permanência prolongada na mesma posição, torna-se indispensável realizar o exame físico criterioso da pele. Dessa forma, quais sinais devem ser observados na avaliação do Sr. Otávio e quais as condutas indicadas?",
     options: [
-      { label: "A", text: "Inspeciona a pele das regiões submetidas à pressão, com atenção especial à região sacral e aos membros inferiores edemaciados. Ao identificar a hiperemia sacral, realiza massagem suave para estimular a circulação local e verifica posteriormente se houve regressão. Reposiciona o paciente na cadeira e utiliza uma almofada em formato de anel para proporcionar maior conforto." },
-      { label: "B", text: "Inspeciona cuidadosamente a região sacral e as demais áreas submetidas à pressão, avaliando alterações e integridade da pele. Ao identificar hiperemia sacral que não embranquece à digitopressão, reconhece o achado como compatível com LPP em estágio 1 e alivia imediatamente a pressão sobre a região. Reposiciona o paciente e utiliza superfície de apoio com propriedades para redistribuição da pressão, mantendo a inspeção frequente da pele." },
-      { label: "C", text: "Inspeciona a região sacral e os membros inferiores e verifica a integridade da pele. Considerando que o paciente consegue permanecer sentado e não apresenta dor, mantém a permanência na cadeira, orientando mudanças periódicas de posição frequentes, utilizando uma almofada adequada para redistribuir a pressão. Programa nova inspeção da região sacral após o retorno ao leito." },
-      { label: "D", text: "Inspeciona a região sacral e identifica que a hiperemia não regride após o alívio da pressão, considerando o achado compatível com LPP em estágio 1. Transfere o paciente para o leito em decúbito dorsal, utiliza superfícies de apoio para proporcionar maior conforto e eleva os membros inferiores devido ao edema. Programa nova inspeção da pele no dia seguinte." }
+      { label: "A", text: "Inspecionar a pele das regiões submetidas à pressão, com atenção especial à região sacral e aos membros inferiores edemaciados. Ao identificar a hiperemia sacral, realizar massagem suave para estimular a circulação local e verificar posteriormente se houve regressão. Reposicionar o paciente na cadeira e utilizar uma almofada em formato de anel para proporcionar maior conforto." },
+      { label: "B", text: "Inspecionar cuidadosamente a região sacral e as demais áreas submetidas à pressão, avaliando alterações e integridade da pele. Ao identificar hiperemia sacral que não embranquece à digitopressão, reconhecer o achado como compatível com LPP em estágio 1 e aliviar imediatamente a pressão sobre a região. Reposicionar o paciente e utilizar superfície de apoio com propriedades para redistribuição da pressão, mantendo a inspeção frequente da pele." },
+      { label: "C", text: "Inspecionar a região sacral e os membros inferiores e verificar a integridade da pele. Considerando que o paciente consegue permanecer sentado e não apresenta dor, manter a permanência na cadeira, orientando mudanças periódicas de posição frequentes, utilizando uma almofada adequada para redistribuir a pressão. Programar nova inspeção da região sacral após o retorno ao leito." },
+      { label: "D", text: "Inspecionar a região sacral e identificar que a hiperemia não regride após o alívio da pressão, considerando o achado compatível com LPP em estágio 1. Transferir o paciente para o leito em decúbito dorsal, utilizar superfícies de apoio para proporcionar maior conforto e elevar os membros inferiores devido ao edema. Programar nova inspeção da pele no dia seguinte." }
     ],
     correctAnswer: 1,
     letter: "I",
@@ -181,14 +181,14 @@ export const patients: PatientCase[] = [
     },
     lesionDescription: "Hiperemia que não embranquece ao toque em região sacral, 8 cm (LPP Estágio 1). Edema generalizado em MMII (3+/4+).",
     treatmentQuestion: "O que deve ser feito para prevenir uma complicação dessa lesão?",
-    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "PHMB (Polihexanida)", "Soro Fisiológico", "Alginato de Cálcio", "Colchão Pneumático", "Alginato de Cálcio com Prata", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco"],
-    correctTreatments: ["Hidrocolóide", "Colchão Pneumático"],
-    treatmentExplanation: "Placa de Hidrocolóide para reduzir a pressão e o atrito no local da lesão; Colchão Pneumático como superfície de suporte para redistribuição de pressão (não local).",
+    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "Alginato de Cálcio", "Alginato de Cálcio com Prata", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco"],
+    correctTreatments: ["Hidrocolóide"],
+    treatmentExplanation: "Placa de Hidrocolóide para reduzir a pressão e o atrito no local, protegendo a pele íntegra com hiperemia não branqueável (LPP Estágio 1).",
     nursingAction: "Manejo da anasarca e proteção da pele friável; uso de superfícies de suporte (colchão pneumático) devido ao peso elevado (IMC 42)."
   },
   {
-    id: 205,
-    bed: "Leito 205",
+    id: 204,
+    bed: "Leito 204",
     name: "Manoel Silva",
     age: 76,
     diagnosis: "Fratura de fêmur D (aguarda cirurgia)",
@@ -200,12 +200,12 @@ export const patients: PatientCase[] = [
     },
     scenario: "O Sr. Manoel está no 2º dia de internação por fratura de fêmur direito. Encontra-se emagrecido, acamado e dependente para mobilização, apresentando importante limitação de movimentos e sinais de dor. No calcâneo esquerdo, apresenta lesão de aproximadamente 5 cm, com tecido acastanhado e escurecido, seco e de bordas regulares.",
     enigmaTitle: "Enigma: Verificar a superfície de suporte (\"V\")",
-    enigmaQuestion: "Ao avaliar o Sr. Manoel, você percebe que sua condição clínica exige atenção especial à superfície de suporte e ao posicionamento no leito. Considerando seu elevado risco de LPP e a lesão já presente no calcâneo, qual conjunto de medidas é mais adequado para redistribuir a pressão e proteger as áreas vulneráveis?",
+    enigmaQuestion: "Levando em conta o alto risco de LPP do Sr. Manoel e a presença de lesão no calcâneo, sua condição exige cuidados específicos quanto ao posicionamento na cama e ao tipo de superfície de suporte. Diante disso, qual é o conjunto de intervenções mais indicado para proteger as regiões vulneráveis e redistribuir a pressão de forma adequada?",
     options: [
-      { label: "A", text: "Utiliza colchão hospitalar convencional e almofadas em formato de anel / \"donuts\" para aliviar a pressão nas proeminências ósseas. Mantém os calcâneos elevados, sem contato com o leito e realiza o reposicionamento a cada hora com auxílio de lençol móvel." },
-      { label: "B", text: "Utiliza superfície de suporte com propriedades de redistribuição de pressão, associada ao reposicionamento do paciente. Mantém os calcâneos elevados, sem contato com o leito e, quando tolerado, posiciona o paciente em decúbito lateral com inclinação de aproximadamente 30°." },
-      { label: "C", text: "Utiliza colchão pneumático para redistribuição da pressão e mantém os calcâneos elevados, sem contato direto com o leito. Devido à fratura e à dor, reduz ao mínimo as mudanças de posição, mantendo o paciente em decúbito dorsal e utilizando ataduras nos calcâneos para protegê-los de fricção." },
-      { label: "D", text: "Utiliza colchão de espuma perfilada (\"casca de ovo\") e adiciona várias camadas de lençóis para tornar a superfície mais macia. Mantém um lençol móvel para auxiliar na movimentação e eleva os calcâneos com almofadas. Realiza mudanças periódicas de posição, de acordo com a tolerância do paciente." }
+      { label: "A", text: "Utilizar colchão hospitalar convencional e almofadas em formato de anel / \"donuts\" para aliviar a pressão nas proeminências ósseas. Manter os calcâneos elevados, sem contato com o leito e realizar o reposicionamento a cada hora com auxílio de lençol móvel." },
+      { label: "B", text: "Utilizar superfície de suporte com propriedades de redistribuição de pressão, associada ao reposicionamento do paciente. Manter os calcâneos elevados, sem contato com o leito e, quando tolerado, posicionar o paciente em decúbito lateral com inclinação de aproximadamente 30°." },
+      { label: "C", text: "Utilizar colchão pneumático para redistribuição da pressão e manter os calcâneos elevados, sem contato direto com o leito. Devido à fratura e à dor, reduzir ao mínimo as mudanças de posição, mantendo o paciente em decúbito dorsal e utilizando ataduras nos calcâneos para protegê-los de fricção." },
+      { label: "D", text: "Utilizar colchão de espuma perfilada (\"casca de ovo\") e adicionar várias camadas de lençóis para tornar a superfície mais macia. Manter um lençol móvel para auxiliar na movimentação e elevar os calcâneos com almofadas. Realizar mudanças periódicas de posição, de acordo com a tolerância do paciente." }
     ],
     correctAnswer: 1,
     letter: "V",
@@ -229,14 +229,14 @@ export const patients: PatientCase[] = [
     },
     lesionDescription: "Dermatite associada à incontinência em região perineal. Lesão Tissular Profunda (LTP) de 5 cm em calcâneo E, com tecido acastanhado escurecido seco, bordas regulares.",
     treatmentQuestion: "Qual a conduta para tratamento da lesão?",
-    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "PHMB (Polihexanida)", "Soro Fisiológico", "Alginato de Cálcio", "AGE (Ácidos Graxos Essenciais)", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco", "Coxim"],
-    correctTreatments: ["Hidrocolóide", "AGE (Ácidos Graxos Essenciais)", "Coxim"],
-    treatmentExplanation: "Coxins para redistribuição de pressão, mantendo os calcanhares \"flutuando\"; AGE ou Placa de Hidrocolóide para hidratar o tecido acastanhado.",
+    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "Alginato de Cálcio", "AGE (Ácidos Graxos Essenciais)", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco"],
+    correctTreatments: ["Hidrogel", "AGE (Ácidos Graxos Essenciais)"],
+    treatmentExplanation: "Hidrogel para hidratar e amolecer o tecido acastanhado e ressecado; AGE para proteção e hidratação da pele perilesional, associados ao alívio total da pressão no calcâneo.",
     nursingAction: "Uso de coxins para \"flutuar\" os calcanhares (elevação sem contato com a cama) e aplicação de creme barreira na região perineal."
   },
   {
-    id: 206,
-    bed: "Leito 206",
+    id: 205,
+    bed: "Leito 205",
     name: "Antônia Ferreira",
     age: 82,
     diagnosis: "Síndrome de imobilidade (cadeira de rodas) / ITU",
@@ -248,12 +248,12 @@ export const patients: PatientCase[] = [
     },
     scenario: "A Sra. Antônia está com alta programada. É cadeirante e dependente para mobilização e apresenta uma lesão sacral de 5 cm, com tecido de granulação, bordas regulares e sem exsudato. Apresenta boa aceitação da dieta ofertada, porém utiliza fralda, mantendo a umidade como um fator de risco para a pele. Na alta, a paciente e seus cuidadores precisarão dar continuidade às medidas para favorecer a cicatrização e prevenir novas lesões.",
     enigmaTitle: "Enigma: Reposicionamento (\"R\")",
-    enigmaQuestion: "Antes da alta, você precisa orientar a Sra. Antônia e seus cuidadores sobre reposicionamento, proteção da pele e manutenção das condições favoráveis à cicatrização. Qual estratégia deve fazer parte do plano de cuidados no domicílio?",
+    enigmaQuestion: "Pensando na transição de cuidados da Sra. Antônia, quais orientações sobre posicionamento, cuidados com a pele e cicatrização devem compor o plano de cuidados domiciliares?",
     options: [
-      { label: "A", text: "Orienta mudanças de posição a cada quatro horas durante a noite para preservar o sono, priorizando o decúbito lateral a 90° com apoio de travesseiros. Recomenda manter a dieta habitual, considerando sua boa aceitação, e trocar a fralda em horários previamente estabelecidos." },
-      { label: "B", text: "Orienta reposicionamentos conforme a tolerância da paciente, evitando mudanças frequentes para não comprometer o tecido de granulação. Recomenda manter a ingestão alimentar adequada e realizar a troca da fralda sempre que estiver úmida, mantendo a pele limpa e seca." },
-      { label: "C", text: "Orienta alternância de decúbito a cada duas horas, com auxílio de coxins, e períodos prolongados na cadeira para estimular a funcionalidade. Recomenda manter a ingestão alimentar adequada e realizar higiene da pele e troca da fralda sempre que houver umidade." },
-      { label: "D", text: "Orienta um plano individualizado de reposicionamento, evitando posicionar a paciente sobre a lesão e o decúbito lateral a 90°. Orienta técnicas de movimentação que reduzam fricção e cisalhamento, além de manter ingestão alimentar adequada, higiene da pele e troca da fralda sempre que estiver úmida." }
+      { label: "A", text: "Orientar mudanças de posição a cada quatro horas durante a noite para preservar o sono, priorizando o decúbito lateral a 90° com apoio de travesseiros. Recomendar manter a dieta habitual, considerando sua boa aceitação, e trocar a fralda em horários previamente estabelecidos." },
+      { label: "B", text: "Orientar reposicionamentos conforme a tolerância da paciente, evitando mudanças frequentes para não comprometer o tecido de granulação. Recomendar manter a ingestão alimentar adequada e realizar a troca da fralda sempre que estiver úmida, mantendo a pele limpa e seca." },
+      { label: "C", text: "Orientar alternância de decúbito a cada duas horas, com auxílio de coxins, e períodos prolongados na cadeira para estimular a funcionalidade. Recomendar manter a ingestão alimentar adequada e realizar higiene da pele e troca da fralda sempre que houver umidade." },
+      { label: "D", text: "Orientar um plano individualizado de reposicionamento, evitando posicionar a paciente sobre a lesão e o decúbito lateral a 90°. Orientar técnicas de movimentação que reduzam fricção e cisalhamento, além de manter ingestão alimentar adequada, higiene da pele e troca da fralda sempre que estiver úmida." }
     ],
     correctAnswer: 3,
     letter: "R",
@@ -277,9 +277,9 @@ export const patients: PatientCase[] = [
     },
     lesionDescription: "Lesão de 5 cm em região sacral, com tecido de granulação, bordas regulares, não exsudativa (LPP em fase de cicatrização).",
     treatmentQuestion: "O que deve ser realizado para garantir a continuidade de cicatrização dessa ferida?",
-    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "PHMB (Polihexanida)", "Soro Fisiológico", "Alginato de Cálcio com Prata", "Solução Polimérica", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco", "Coxim"],
-    correctTreatments: ["Hidrocolóide", "PHMB (Polihexanida)", "Solução Polimérica"],
-    treatmentExplanation: "Hidrocolóide para manter o tecido de granulação em ambiente úmido favorável à cicatrização; Solução Polimérica para proteger as bordas regulares; PHMB indicado em caso de presença de biofilme.",
+    productOptions: ["Hidrocolóide", "Papaína 10%", "Papaína 2%", "Alginato de Cálcio com Prata", "Carvão Ativado", "Gaze", "Sulfadiazina de Prata", "Hidrogel", "Hidrofibra", "Óxido de Zinco", "Coxim"],
+    correctTreatments: ["Hidrocolóide"],
+    treatmentExplanation: "Hidrocolóide para manter o tecido de granulação em ambiente úmido, favorecendo a continuidade da cicatrização.",
     nursingAction: "Orientações de alta para a família/ILPI sobre manutenção dos cuidados e prevenção de novas lesões."
   }
 ];
@@ -288,16 +288,16 @@ export const patients: PatientCase[] = [
 // Password spelled: P-R-E-V-I-N-A
 // P, E = Posicionamento de dispositivos e Evitar umidade (201 - Joaquim)
 // A, N = Avaliação de Risco e Nutrição (202 - Lucinda)
-// I = Inspeção (204 - Otávio)
-// V = Verificar superfície de suporte (205 - Manoel)
-// R = Reposicionamento (206 - Antônia)
+// I = Inspeção (203 - Otávio)
+// V = Verificar superfície de suporte (204 - Manoel)
+// R = Reposicionamento (205 - Antônia)
 
 export const LETTER_MAP: Record<number, string[]> = {
   201: ["P", "E"],
   202: ["A", "N"],
-  204: ["I"],
-  205: ["V"],
-  206: ["R"],
+  203: ["I"],
+  204: ["V"],
+  205: ["R"],
 };
 
 export const LETTER_MEANINGS: Record<string, string> = {
@@ -314,6 +314,9 @@ export const LETTER_MEANINGS: Record<string, string> = {
 export const PREVINA_ORDER = ["P", "R", "E", "V", "I", "N", "A"];
 
 // Available treatment products for Phase 3
+// Nota: Soro Fisiológico, PHMB e Colchão Pneumático foram retirados do catálogo
+// pois a etapa de limpeza já é considerada realizada e superfícies de suporte
+// não devem ser apresentadas como produto de tratamento.
 export const TREATMENT_PRODUCTS = [
   "AGE (Ácidos Graxos Essenciais)",
   "Alginato de Cálcio",
@@ -321,7 +324,6 @@ export const TREATMENT_PRODUCTS = [
   "Carvão Ativado",
   "Carvão Ativado com Prata",
   "Colagenase",
-  "Colchão Pneumático",
   "Coxim",
   "Creme Barreira",
   "Filme Transparente",
@@ -333,11 +335,14 @@ export const TREATMENT_PRODUCTS = [
   "Óxido de Zinco",
   "Papaína 2%",
   "Papaína 10%",
-  "PHMB (Polihexanida)",
   "Solução Polimérica",
-  "Soro Fisiológico",
   "Sulfadiazina de Prata"
 ];
+
+// Nota exibida na Fase 3: a limpeza da lesão já foi realizada conforme indicação;
+// o foco desta etapa é o tratamento específico.
+export const TREATMENT_CLEANING_NOTE =
+  "Considere a etapa de limpeza já realizada, conforme a indicação. O foco desta etapa é o tratamento específico.";
 
 export const BRADEN_CATEGORIES = [
   {
@@ -384,8 +389,8 @@ export const BRADEN_CATEGORIES = [
     name: "Nutrição",
     key: "nutrition" as const,
     levels: [
-      { score: 1, label: "Muito Pobre", desc: "Nunca come uma refeição completa" },
-      { score: 2, label: "Provavelmente Inadequada", desc: "Raramente come uma refeição completa" },
+      { score: 1, label: "Muito Pobre", desc: "Nunca come uma refeição completa (aceitação < 30%)" },
+      { score: 2, label: "Provavelmente Inadequada", desc: "Raramente come uma refeição completa (aceitação < 50%)" },
       { score: 3, label: "Adequada", desc: "Come mais da metade da maioria das refeições" },
       { score: 4, label: "Excelente", desc: "Come a maior parte de cada refeição" },
     ]
@@ -413,3 +418,34 @@ export function getBradenRisk(total: number): string {
 
 // "Complete a palavra: ESCALA DE ______"
 export const PHASE2_WORD_ANSWER = "BRADEN";
+
+// Referência bibliográfica exibida no rodapé da tela da Escala de Braden.
+export const BRADEN_REFERENCE =
+  "Paranhos WY. Avaliação de risco para úlceras de pressão por meio da Escala de Braden, na língua portuguesa. 1999.";
+
+// --- Fase 2: jogos lúdicos sobre a Escala de Braden ---
+
+// Caça-palavras com as categorias da Escala de Braden (sem espaços/acentos para a grade).
+export const BRADEN_WORDSEARCH_WORDS: { word: string; label: string }[] = [
+  { word: "BRADEN", label: "Braden" },
+  { word: "PERCEPCAO", label: "Percepção Sensorial" },
+  { word: "UMIDADE", label: "Umidade" },
+  { word: "ATIVIDADE", label: "Atividade" },
+  { word: "MOBILIDADE", label: "Mobilidade" },
+  { word: "NUTRICAO", label: "Nutrição" },
+  { word: "FRICCAO", label: "Fricção e Cisalhamento" },
+];
+
+// Jogo da memória: par [pontuação total] <-> [risco equivalente], com base em getBradenRisk().
+export const BRADEN_RISK_MEMORY_PAIRS: { id: number; range: string; risk: string }[] = [
+  { id: 1, range: "6 a 9", risk: "Risco Muito Alto" },
+  { id: 2, range: "10 a 12", risk: "Risco Alto" },
+  { id: 3, range: "13 a 14", risk: "Risco Moderado" },
+  { id: 4, range: "15 a 18", risk: "Risco Baixo" },
+  { id: 5, range: "19 a 23", risk: "Sem Risco" },
+];
+
+// --- Tela final: "Para se aprofundar" (QR Code) ---
+// Link configurável para as diretrizes/referências atualizadas sobre prevenção e
+// tratamento de Lesão por Pressão. Atualizar com a URL oficial antes da publicação.
+export const DEEPEN_REFERENCE_URL = "https://example.com/diretrizes-lpp";

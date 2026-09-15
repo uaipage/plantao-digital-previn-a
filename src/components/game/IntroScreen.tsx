@@ -1,5 +1,6 @@
 import React from "react";
 import { Stethoscope, ArrowRight } from "lucide-react";
+import { SupervisorMessage } from "./Supervisor";
 
 interface IntroScreenProps {
   onNext: () => void;
@@ -20,6 +21,13 @@ const IntroScreen: React.FC<IntroScreenProps> = ({ onNext }) => {
           </h1>
           <p className="text-muted-foreground">Unidade de Clínica Médica</p>
         </div>
+
+        <SupervisorMessage pose="greet">
+          <p>
+            Olá! Eu sou a <strong>Supervisora de Enfermagem</strong> desta unidade e vou acompanhar você
+            durante todo o plantão de hoje. Sempre que precisar de uma orientação, estarei por aqui!
+          </p>
+        </SupervisorMessage>
 
         <div className="hospital-card">
           <p className="text-foreground leading-relaxed text-base">

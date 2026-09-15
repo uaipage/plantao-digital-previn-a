@@ -11,6 +11,7 @@ import BradenScreen from "@/components/game/BradenScreen";
 import TreatmentScreen from "@/components/game/TreatmentScreen";
 import Phase2WordScreen from "@/components/game/Phase2WordScreen";
 import Phase2TransitionScreen from "@/components/game/Phase2TransitionScreen";
+import BradenGamesScreen from "@/components/game/BradenGamesScreen";
 import Phase3TransitionScreen from "@/components/game/Phase3TransitionScreen";
 import FinalChallengeScreen from "@/components/game/FinalChallengeScreen";
 import CompleteScreen from "@/components/game/CompleteScreen";
@@ -135,7 +136,15 @@ const Index = () => {
           <Phase2TransitionScreen
             phase2BradenInputs={state.phase2BradenInputs}
             onBack={() => goTo("dashboard")}
-            onContinuePhase3={() => goTo("phase3-transition")}
+            onContinuePhase3={() => goTo("braden-games")}
+          />
+        );
+
+      case "braden-games":
+        return (
+          <BradenGamesScreen
+            onBack={() => goTo("phase2-transition")}
+            onContinue={() => goTo("phase3-transition")}
           />
         );
 

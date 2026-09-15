@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowLeft, ArrowRight, CheckCircle2, XCircle, HelpCircle } from "lucide-react";
-import { PHASE2_WORD_ANSWER } from "@/data/gameData";
+import { PHASE2_WORD_ANSWER, BRADEN_REFERENCE } from "@/data/gameData";
+import { SupervisorMessage } from "./Supervisor";
 
 interface Phase2WordScreenProps {
   wordInput: string;
@@ -48,10 +49,12 @@ const Phase2WordScreen: React.FC<Phase2WordScreenProps> = ({
           </p>
         </div>
 
-        <div className="hospital-card text-left text-sm text-foreground italic">
-          "Qual escala devemos utilizar para classificar o risco de desenvolvimento de Lesão por Pressão?"
-          <p className="text-right mt-1 not-italic text-xs text-muted-foreground">— Supervisora de Enfermagem</p>
-        </div>
+        <SupervisorMessage pose="explain" align="left" className="text-left">
+          <p>
+            Na nossa instituição temos padronizada uma escala bastante utilizada para classificar o
+            risco de desenvolvimento de Lesão por Pressão, você conhece ela?
+          </p>
+        </SupervisorMessage>
 
         <div>
           <label className="text-sm font-medium text-foreground block mb-2">
@@ -98,6 +101,10 @@ const Phase2WordScreen: React.FC<Phase2WordScreenProps> = ({
             <ArrowRight className="w-4 h-4" />
           </button>
         )}
+
+        <p className="text-[11px] text-muted-foreground/80 leading-relaxed border-t border-border pt-3 mt-2">
+          {BRADEN_REFERENCE}
+        </p>
       </div>
     </div>
   );
